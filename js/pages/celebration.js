@@ -490,15 +490,26 @@
       if (node && node.userData.alive) extinguish(node);
     }
 
-    holder.addEventListener("pointerdown", function (e) {
+    function isSceneTouch(e) {
+      var n = e.target;
+      while (n && n !== document) {
+        if (n.id === "scene") return true;
+        if (n.id === "hud" || n.classList && n.classList.contains("chrome")) return false;
+        n = n.parentNode;
+      }
+      return false;
+    }
+
+    document.addEventListener("pointerdown", function (e) {
+      if (!isSceneTouch(e)) return;
       pointerActive = true;
       dragging = false;
       startX = lastX = e.clientX;
       startY = e.clientY;
       try { holder.setPointerCapture(e.pointerId); } catch (err) {}
-    });
+    }, true);
 
-    holder.addEventListener("pointermove", function (e) {
+    document.addEventListener("pointermove", function (e) {
       if (!pointerActive) return;
       var dx = e.clientX - lastX;
       lastX = e.clientX;
@@ -515,7 +526,7 @@
         var targetCamX = Math.max(-CAM_DRIFT, Math.min(CAM_DRIFT, camera.position.x + dx * 0.0006));
         camera.position.x = targetCamX;
       }
-    }, { passive: false });
+    }, { capture: true, passive: false });
 
     function pointerEnd(e) {
       if (!pointerActive) return;
@@ -526,11 +537,11 @@
       }
       dragging = false;
     }
-    holder.addEventListener("pointerup", pointerEnd);
-    holder.addEventListener("pointercancel", function () {
+    document.addEventListener("pointerup", pointerEnd, true);
+    document.addEventListener("pointercancel", function () {
       pointerActive = false;
       dragging = false;
-    });
+    }, true);
 
     document.getElementById("confettiBtn").addEventListener("click", function () {
       if (REDUCED) { confettiBurst(0, 4.6, 0); return; }

@@ -476,6 +476,7 @@ body::after {
   padding: 90px 20px calc(40px + env(safe-area-inset-bottom));
   pointer-events: none;
 }
+.page-celebrate .stage { pointer-events: none; }
 .page-celebrate .stage > * { pointer-events: auto; }
 .scene.interactive { touch-action: none; overscroll-behavior: none; }
 
