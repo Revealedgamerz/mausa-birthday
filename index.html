@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Happy Birthday, Mausa Ji | A Celebration</title>
-  <meta name="description" content="A quiet, elegant digital birthday celebration for Mausa Ji.">
+  <meta name="description" content="A quiet, elegant single-page birthday celebration for Mausa Ji.">
   <meta name="theme-color" content="#050818">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1028'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23d9b46a' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,27 +12,156 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:ital,wght@0,300;0,400;0,500;1,400&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body class="page-welcome" data-page="1">
+<body data-sec="0">
 
   <div class="progress" aria-hidden="true"><i></i></div>
   <div class="scene" id="scene" aria-hidden="true"></div>
 
   <div class="page-wrap">
-    <main class="stage">
-      <p class="kicker" id="kicker">A quiet little celebration</p>
-      <h1 class="display hero-title" id="heroTitle">
-        <span class="line"><span>Happy Birthday,</span></span>
-        <span class="line"><span><em>Mausa Ji</em></span></span>
-      </h1>
-      <p class="hero-sub" id="heroSub">A small moment, made with care for someone very special in our lives.</p>
-      <div class="hero-enter" id="heroEnter">
-        <a href="wish.html" class="btn btn-gold" data-nav>Enter Celebration</a>
-      </div>
-    </main>
+    <main id="root">
 
-    <footer class="site-foot">
-      <p>Happy Birthday &middot; Mausa Ji</p>
-    </footer>
+      <!-- 1 · Welcome -->
+      <section class="sec sec-hero" id="sec-welcome">
+        <p class="kicker" id="kicker">A quiet little celebration</p>
+        <h1 class="display hero-title">
+          <span class="line"><span>Happy Birthday,</span></span>
+          <span class="line"><span><em>Mausa Ji</em></span></span>
+        </h1>
+        <p class="hero-sub" id="heroSub">A small moment, made with care for someone very special in our lives.</p>
+        <div class="hero-enter">
+          <button type="button" class="btn btn-gold" id="enterBtn">Enter Celebration</button>
+        </div>
+      </section>
+
+      <!-- 2 · Wish (fully black + fireworks) -->
+      <section class="sec" id="sec-wish">
+        <div class="wish-wrap">
+          <p class="kicker" style="justify-content:center">Birthday blessings</p>
+          <h1 class="display wish-heading">A Special Wish</h1>
+          <div class="ornament" aria-hidden="true">
+            <svg viewBox="0 0 150 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+              <path d="M4 12h48M98 12h48"/>
+              <path d="M60 12c4-5 8-8 15-8s11 3 15 8c-4 5-8 8-15 8s-11-3-15-8z"/>
+              <circle cx="75" cy="12" r="2.4" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+          <div class="verse" id="verse">
+            <p class="dc">Mausa Ji, today is your day, and we wish you a very happy birthday from all of us.</p>
+            <p>We may not know the small details of your everyday life, but our wish is simple: may every part of your year be filled with joy.</p>
+            <p>May health stay strong, may your mind stay light, and may <span class="hi">laughter always echo</span> in your home.</p>
+            <p>May this new year of your life bring steady health, peaceful days, and every success you have quietly been working toward. May your home stay full of laughter, and your heart stay full of ease.</p>
+          </div>
+          <p class="wish-sign">With love and respect<small>from the family</small></p>
+        </div>
+      </section>
+
+      <!-- 3 · Celebration (no cake: sky, fireworks, confetti) -->
+      <section class="sec sec-celebrate" id="sec-celebration">
+        <div class="celebrate-hud">
+          <h1 class="display celebrate-title">The Celebration</h1>
+          <p class="kicker" style="justify-content:center">A sky full of light</p>
+          <div class="celebrate-actions">
+            <button type="button" class="btn btn-gold" id="confettiBtn">Rain Confetti</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 · Blessings -->
+      <section class="sec" id="sec-blessings">
+        <div class="bless-wrap">
+          <header class="bless-head">
+            <p class="kicker" style="justify-content:center">From the heart</p>
+            <h1 class="display bless-title">Blessings &amp; Wishes</h1>
+            <p class="bless-sub">Six small wishes, sent with respect and warmth for the year ahead.</p>
+          </header>
+          <div class="bless-grid" id="grid">
+            <article class="bless-card">
+              <span class="seal" aria-hidden="true"></span>
+              <div class="bless-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4L12 3z"/>
+                  <path d="M19 15l.8 1.9 1.9.8-1.9.8L19 20.5l-.8-2-1.9-.8 1.9-.8L19 15z"/>
+                </svg>
+              </div>
+              <h3>Joy</h3>
+              <p>May every day hold a little happiness, even in the smallest moments. May life feel light and bright.</p>
+            </article>
+            <article class="bless-card">
+              <span class="seal" aria-hidden="true"></span>
+              <div class="bless-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21c-4-2.5-7-5.8-7-10a7 7 0 0 1 14 0c0 4.2-3 7.5-7 10z"/>
+                  <path d="M12 7c-1.2 1.4-2 2.6-2 4a2 2 0 0 0 4 0c0-1.4-.8-2.6-2-4z"/>
+                </svg>
+              </div>
+              <h3>Health</h3>
+              <p>Good health and freshness always by your side. Energy through the day, and a mind that never feels heavy.</p>
+            </article>
+            <article class="bless-card">
+              <span class="seal" aria-hidden="true"></span>
+              <div class="bless-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 11l9-7 9 7"/>
+                  <path d="M5 9.5V21h14V9.5"/>
+                  <path d="M10 21v-6h4v6"/>
+                </svg>
+              </div>
+              <h3>Family</h3>
+              <p>May the love and company of dear ones always remain. May every festival arrive at your home, with the people you love around you.</p>
+            </article>
+            <article class="bless-card">
+              <span class="seal" aria-hidden="true"></span>
+              <div class="bless-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 20c1-6 4-10 8-14"/>
+                  <path d="M12 6h5M17 6v5"/>
+                  <path d="M4 5h5M4 5v5"/>
+                </svg>
+              </div>
+              <h3>New Beginnings</h3>
+              <p>May new beginnings bring happiness and success. Whatever you start next, may it go well.</p>
+            </article>
+            <article class="bless-card">
+              <span class="seal" aria-hidden="true"></span>
+              <div class="bless-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 13a8 8 0 1 1-8-8"/>
+                  <path d="M20 5v6h-6"/>
+                </svg>
+              </div>
+              <h3>Peace of Mind</h3>
+              <p>May your mind find calm and your heart find quiet. Restful nights, and mornings that feel fresh.</p>
+            </article>
+            <article class="bless-card">
+              <span class="seal" aria-hidden="true"></span>
+              <div class="bless-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l2.2 4.7 5 .5-3.7 3.4 1 5L12 14.2l-4.5 2.4 1-5L4.8 8.2l5-.5L12 3z"/>
+                </svg>
+              </div>
+              <h3>Dreams</h3>
+              <p>May every dream come true, one ambition at a time. May what lies in your heart find its way to you.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 · Finale -->
+      <section class="sec sec-finale" id="sec-finale">
+        <h1 class="display finale-title">Happy Birthday, <em>Mausa Ji</em>!</h1>
+        <p class="finale-line">Wishing You a Wonderful Year Ahead</p>
+        <div class="finale-medallion" aria-hidden="true">
+          <div class="ring"><div class="core">M</div></div>
+        </div>
+        <div class="finale-actions">
+          <button type="button" class="btn btn-ghost" id="topBtn">Begin Again</button>
+        </div>
+        <footer class="site-foot">
+          <p>Thank you for being part of our lives. &middot; Music: <a href="https://incompetech.com/music/royalty-free/music.html" target="_blank" rel="noopener">Carefree</a> by Kevin MacLeod, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
+        </footer>
+      </section>
+
+    </main>
   </div>
 
   <div class="chrome" role="toolbar" aria-label="Page controls">
@@ -44,7 +173,10 @@
       <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
     </button>
     <div class="pager" id="dots" aria-hidden="true"></div>
-    <button type="button" class="chev-btn" id="nextPage" aria-label="Next page">
+    <button type="button" class="chev-btn" id="prevPage" aria-label="Previous section">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <button type="button" class="chev-btn" id="nextPage" aria-label="Next section">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </button>
   </div>
@@ -59,6 +191,6 @@
   </div>
 
   <script src="js/shared.js"></script>
-  <script src="js/pages/welcome.js"></script>
+  <script src="js/single.js"></script>
 </body>
 </html>
