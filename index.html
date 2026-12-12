@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Birthday, Mausa Ji | A Celebration</title>
+  <meta name="description" content="A quiet, elegant digital birthday celebration for Mausa Ji.">
+  <meta name="theme-color" content="#050818">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1028'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23d9b46a' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:ital,wght@0,300;0,400;0,500;1,400&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-welcome" data-page="1">
+
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <div class="scene" id="scene" aria-hidden="true"></div>
+
+  <div class="page-wrap">
+    <main class="stage">
+      <p class="kicker" id="kicker">A quiet little celebration</p>
+      <h1 class="display hero-title" id="heroTitle">
+        <span class="line"><span>Happy Birthday,</span></span>
+        <span class="line"><span><em>Mausa Ji</em></span></span>
+      </h1>
+      <p class="hero-sub" id="heroSub">A small moment, made with care for someone very special in our lives.</p>
+      <div class="hero-enter" id="heroEnter">
+        <a href="wish.html" class="btn btn-gold" data-nav>Enter Celebration</a>
+      </div>
+    </main>
+
+    <footer class="site-foot">
+      <p>Shubh Janamdin &middot; Mausa Ji</p>
+    </footer>
+  </div>
+
+  <div class="chrome" role="toolbar" aria-label="Page controls">
+    <button type="button" class="icon-btn" id="soundBtn" aria-pressed="false" aria-label="Play background music">
+      <svg class="sound-on-path" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 9v6h4l5 4V5L8 9H4z"/>
+        <path d="M16.5 8.5a5 5 0 0 1 0 7"/>
+      </svg>
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <div class="pager" id="dots" aria-hidden="true"></div>
+    <button type="button" class="chev-btn" id="nextPage" aria-label="Next page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+
+  <div id="curtain" aria-hidden="true"></div>
+  <div id="boot" aria-hidden="true">
+    <div class="boot-mark">
+      <svg viewBox="0 0 64 64" fill="none" stroke="#ecd9a8" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+        <path d="M32 12c8 8 12 14 12 22a12 12 0 0 1-24 0c0-8 4-14 12-22z"/>
+      </svg>
+    </div>
+  </div>
+
+  <script src="js/shared.js"></script>
+  <script src="js/pages/welcome.js"></script>
+</body>
+</html>
