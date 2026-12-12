@@ -389,7 +389,7 @@ body::after {
 
 /* ---------- wish page ---------- */
 
-.page-wish { background: radial-gradient(110% 80% at 50% 8%, rgba(26, 34, 71, 0.65), transparent 60%); }
+.page-wish { background: radial-gradient(110% 80% at 50% 8%, rgba(18, 24, 52, 0.9), rgba(7, 11, 29, 0.55) 55%, transparent 72%); }
 
 .wish-wrap {
   max-width: 720px;
@@ -413,11 +413,20 @@ body::after {
 }
 
 .verse {
+  position: relative;
   margin-top: 20px;
   font-size: clamp(1.02rem, 1.2vw + 0.8rem, 1.22rem);
   line-height: 1.95;
-  color: var(--ivory-70);
-  font-weight: 300;
+  color: var(--ivory);
+  font-weight: 400;
+  text-shadow: 0 1px 14px rgba(5, 8, 24, 0.6);
+  background: linear-gradient(180deg, rgba(10, 16, 40, 0.4), rgba(8, 12, 32, 0.62));
+  border: 1px solid rgba(217, 180, 106, 0.14);
+  border-radius: var(--radius-lg);
+  padding: 34px 30px 20px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 .verse p { margin-top: 22px; }
 .verse .dc::first-letter {
@@ -468,6 +477,7 @@ body::after {
   pointer-events: none;
 }
 .page-celebrate .stage > * { pointer-events: auto; }
+.scene.interactive { touch-action: none; overscroll-behavior: none; }
 
 .celebrate-hud .kicker { margin-top: 8px; }
 .celebrate-title { font-size: clamp(2rem, 6.5vw, 3.6rem); }
@@ -476,7 +486,14 @@ body::after {
   font-size: 13px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--ivory-45);
+  color: var(--gold-bright);
+  background: rgba(9, 14, 34, 0.65);
+  border: 1px solid rgba(217, 180, 106, 0.3);
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  display: inline-block;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 .celebrate-actions {
   margin-top: 26px;
